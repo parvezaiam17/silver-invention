@@ -1,0 +1,93 @@
+h2{
+    text-align: justify;
+    padding: 0px 10px;
+    margin: 10px 20px;
+}
+#Last{
+    text-align: justify;
+    padding: 0px 10px;
+    margin: 10px 20px;
+}
+p{
+    text-align: justify;
+    font-size: larger;
+
+}
+.suzuki{
+    text-align: center;
+    background-color: rgb(255, 252, 252);
+    padding: 10px 20px 20px;
+    margin: 15px 20px;
+    box-shadow: black 2px 2px 8px ;
+}
+#bike-card{
+    text-align: justify;
+}
+.suzuki{
+    display: block;
+    width: auto;
+    height: auto;
+}
+.suzuki img{
+    width: 56%;
+    padding: 15px 10px;
+    margin:  50px auto;
+    display: block;
+    box-shadow:  white 2px 2px 8px;
+}
+.suzuki a{
+    text-decoration: none;
+    color: blue;
+}
+h1{
+    text-align: center;
+    padding: 5px 15px;
+    display: block;
+}
+.bike-container{
+    display: flex;
+    flex-wrap:wrap;
+    box-shadow: black 2px 2px 8px;
+    gap: 5px;
+}
+.bike-container{
+    margin: 15px 20px;
+    padding: 10px;
+    display: flex;
+}
+.bike-item{
+    display: block;
+    text-align: justify;
+    padding: 10px;
+    margin: 5px;
+    box-shadow: rgb(100, 94, 94) 1px 1px 7px;
+}
+.bike-item img{
+    width: 274px;
+    height: auto;
+}
+.bike-item p{
+    font-size: large;
+    padding: 2px;
+    margin: 5px 5px;
+}
+.bike-item a{
+    text-decoration: none;
+    display: inline-block;
+    margin:10px 6px;
+    padding: 7px 90px;
+    border: 1px solid;
+    color: rgb(231, 16, 16);
+}
+.bike-item a:hover{
+    text-align: none;
+    color: blue;
+}
+.bike-item p{
+    font-size: 18px;
+    color: black;
+}
+.bike-item span{
+    font-weight: bold;
+    color: black;
+}
